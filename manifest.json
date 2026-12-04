@@ -5,6 +5,9 @@
   "categories": [
     "voice"
   ],
+  "requires": [
+    "ai"
+  ],
   "keywords": [
     "语音输入",
     "录音转文字",
@@ -43,7 +46,7 @@
     "zh-TW",
     "en-US"
   ],
-  "version": "0.1.6",
+  "version": "0.1.7",
   "targets": {
     "desktop": {
       "minAppVersion": "0.68.0"
